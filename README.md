@@ -88,7 +88,7 @@ todo-cli/
 
 ## 👤 Author
 
-**Yaswanth**
+** T Yaswanth Hari**
 B.Tech, Siddharth Institute of Engineering & Technology, Puttur
 
 [![GitHub](https://img.shields.io/badge/GitHub-yaswanthhari-181717?style=flat-square&logo=github)](https://github.com/yaswanthhari)
